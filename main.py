@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import PlainTextResponse
 from prometheus_client import Counter, generate_latest, CONTENT_TYPE_LATEST
 
-EMAIL = "YOUR_EMAIL@example.com"
+EMAIL = "24f3000591@ds.study.iitm.ac.in"
 
 app = FastAPI()
 
